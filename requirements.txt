@@ -1,4 +1,5 @@
-aiogram
-gspread
-oauth2client
-apscheduler
+aiogram>=3.7,<4
+gspread>=6.0,<7
+APScheduler>=3.10,<4
+python-dotenv>=1.0
+tzdata>=2024.1
